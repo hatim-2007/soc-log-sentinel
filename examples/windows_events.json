@@ -1,0 +1,61 @@
+{
+  "events": [
+    {
+      "TimeCreated": "2026-12-07T02:15:01Z",
+      "Computer": "WIN-SRV-01",
+      "EventID": 4625,
+      "TargetUserName": "svc_backup",
+      "IpAddress": "203.0.113.77",
+      "Message": "An account failed to log on."
+    },
+    {
+      "TimeCreated": "2026-12-07T02:15:02Z",
+      "Computer": "WIN-SRV-01",
+      "EventID": 4625,
+      "TargetUserName": "svc_backup",
+      "IpAddress": "203.0.113.77",
+      "Message": "An account failed to log on."
+    },
+    {
+      "TimeCreated": "2026-12-07T02:15:03Z",
+      "Computer": "WIN-SRV-01",
+      "EventID": 4625,
+      "TargetUserName": "svc_backup",
+      "IpAddress": "203.0.113.77",
+      "Message": "An account failed to log on."
+    },
+    {
+      "TimeCreated": "2026-12-07T02:15:04Z",
+      "Computer": "WIN-SRV-01",
+      "EventID": 4625,
+      "TargetUserName": "svc_backup",
+      "IpAddress": "203.0.113.77",
+      "Message": "An account failed to log on."
+    },
+    {
+      "TimeCreated": "2026-12-07T02:15:05Z",
+      "Computer": "WIN-SRV-01",
+      "EventID": 4625,
+      "TargetUserName": "svc_backup",
+      "IpAddress": "203.0.113.77",
+      "Message": "An account failed to log on."
+    },
+    {
+      "TimeCreated": "2026-12-07T02:16:10Z",
+      "Computer": "WIN-SRV-01",
+      "EventID": 4698,
+      "TargetUserName": "svc_backup",
+      "TaskName": "\\UpdaterTask",
+      "Message": "A scheduled task was created."
+    },
+    {
+      "TimeCreated": "2026-12-07T02:16:40Z",
+      "Computer": "WIN-SRV-01",
+      "EventID": 4688,
+      "TargetUserName": "svc_backup",
+      "ProcessName": "powershell.exe",
+      "CommandLine": "powershell.exe -NoP -W Hidden -EncodedCommand U3ludGhldGljVGVzdA==",
+      "Message": "A new process has been created."
+    }
+  ]
+}

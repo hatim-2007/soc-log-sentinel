@@ -1,0 +1,4 @@
+TimeCreated,Computer,EventID,TargetUserName,IpAddress,ProcessName,Message
+2026-12-07T02:20:01Z,WIN-DC-01,4732,temp_contractor,198.51.100.88,svchost.exe,A member was added to a security-enabled local group: Administrators
+2026-12-07T02:21:15Z,WIN-DC-01,7045,SYSTEM,198.51.100.88,services.exe,A service was installed in the system: C:\Users\Public\helper.exe via cmd.exe
+2026-12-07T02:22:00Z,WIN-DC-01,4688,temp_contractor,198.51.100.88,vssadmin.exe,vssadmin delete shadows /all /quiet
